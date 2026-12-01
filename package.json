@@ -67,7 +67,7 @@
     "ws": "^8.8.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
+    "@commitlint/cli": "21.3.0",
     "@jabrown93/dev-config": "1.2.11",
     "@types/node": "26.6.11",
     "@types/ws": "8.18.2",
