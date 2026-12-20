@@ -45,10 +45,10 @@
     "lint:fix": "eslint src/**.ts --fix",
     "clean": "rimraf ./dist",
     "compile": "tsc",
-    "build": "npm-run-all clean compile",
+    "build": "npm run clean && npm run compile",
     "watch": "npm run dev-setup && npm run build && npm link && nodemon",
     "semantic-release": "semantic-release --no-ci",
-    "release": "npm-run-all build semantic-release",
+    "release": "npm run build && npm run semantic-release",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
@@ -57,7 +57,7 @@
     "dev-setup": "npm run setup-config && npm run setup-log",
     "setup-config": "if [ ! -f ./test/hbConfig/config.json ]; then cp ./test/hbConfig/config-template.json ./test/hbConfig/config.json; fi",
     "setup-log": "touch $(pwd)/test/hbConfig/homebridge.log && sed -i '' \"s|<log_file>|$(pwd)/test/hbConfig/homebridge.log|g\" $(pwd)/test/hbConfig/config.json",
-    "prepack": "npm-run-all clean compile"
+    "prepack": "npm run build"
   },
   "dependencies": {
     "@homebridge/plugin-ui-utils": "^2.0.0",
@@ -78,7 +78,6 @@
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
     "nodemon": "3.1.14",
-    "npm-run-all2": "9.1.0",
     "prettier": "3.10.3",
     "rimraf": "6.1.5",
     "semantic-release": "26.0.2",
