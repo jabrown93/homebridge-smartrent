@@ -3,6 +3,8 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.4.8](https://github.com/jabrown93/homebridge-smartrent/compare/v2.4.7...v2.4.8) (2026-12-21)
+
 ## [2.4.7](https://github.com/jabrown93/homebridge-smartrent/compare/v2.4.6...v2.4.7) (2026-11-16)
 
 ## [2.4.6](https://github.com/jabrown93/homebridge-smartrent/compare/v2.4.5...v2.4.6) (2026-11-09)
